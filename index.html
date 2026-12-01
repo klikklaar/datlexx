@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datlexx Taxi | Elektrische taxi in Den Haag, boek via WhatsApp</title>
+<meta name="description" content="Datlexx Taxi: persoonlijke en elektrische taxi in Den Haag. Naar Schiphol, Rotterdam The Hague Airport, het station of de stad in. Boek eenvoudig via WhatsApp.">
+<link rel="canonical" href="https://klikklaar.github.io/datlexx/">
+<meta name="theme-color" content="#0E1116">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Datlexx Taxi | Elektrische taxi in Den Haag">
+<meta property="og:description" content="Persoonlijke taxi in een Tesla. Boek via WhatsApp.">
+<meta property="og:image" content="https://klikklaar.github.io/datlexx/img/og.jpg">
+<meta property="og:url" content="https://klikklaar.github.io/datlexx/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800;125,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TaxiService",
+  "name": "Datlexx Taxi",
+  "url": "https://klikklaar.github.io/datlexx/",
+  "image": "https://klikklaar.github.io/datlexx/img/tesla.jpg",
+  "telephone": "+31600000000",
+  "email": "twandarbendy1@gmail.com",
+  "areaServed": ["Den Haag", "Rijswijk", "Delft", "Zoetermeer", "Leidschendam-Voorburg", "Wassenaar"],
+  "provider": { "@type": "LocalBusiness", "name": "Datlexx", "address": { "@type": "PostalAddress", "addressLocality": "Den Haag", "addressCountry": "NL" } }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Ga naar de inhoud</a>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Hoofdmenu">
+    <a class="brand" href="#top" aria-label="Datlexx Taxi, naar boven">
+      <span class="brand-mark" aria-hidden="true">D</span>
+      <span class="brand-name">Datlexx<span>Taxi</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#diensten">Diensten</a>
+      <a href="#boeken">Boeken</a>
+      <a href="#over">Over Twan</a>
+      <a class="pill pill-light js-tel" href="tel:+31600000000">Bel direct</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<section id="top" class="hero">
+  <img class="hero-img" src="img/tesla.jpg" alt="De elektrische Tesla van Datlexx Taxi met blauw taxikenteken, 's avonds" width="1200" height="960">
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>Taxi in Den Haag en omgeving</p>
+    <h1>Rustig op je bestemming. Elektrisch en persoonlijk.</h1>
+    <p class="hero-lead">Datlexx Taxi rijdt je in een stille Tesla naar Schiphol, het station of de stad in. Je rijdt met Twan zelf, geen callcenter. Boek in een minuut via WhatsApp.</p>
+    <div class="hero-actions">
+      <a class="btn btn-blue" href="#boeken">Rit boeken</a>
+      <a class="btn btn-ghost js-wa" href="https://wa.me/31600000000" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="boeken" class="wrap booking-wrap">
+  <form class="booking" id="booking" novalidate>
+    <div class="booking-head">
+      <h2>Boek je rit</h2>
+      <p>Vul je rit in. Je stuurt het als WhatsApp-bericht naar Twan en krijgt snel een prijs terug.</p>
+    </div>
+    <div class="route">
+      <div class="route-line" aria-hidden="true"><span class="pin pin-a"></span><span class="pin-line"></span><span class="pin pin-b"></span></div>
+      <div class="route-fields">
+        <label class="field"><span>Ophalen</span><input id="from" name="from" autocomplete="street-address" placeholder="Bijv. Den Haag Centraal" required></label>
+        <label class="field"><span>Bestemming</span><input id="to" name="to" placeholder="Bijv. Schiphol" required></label>
+      </div>
+    </div>
+    <div class="quick" role="group" aria-label="Snel kiezen">
+      <span>Snel kiezen:</span>
+      <button type="button" data-to="Schiphol Airport">Schiphol</button>
+      <button type="button" data-to="Rotterdam The Hague Airport">Rotterdam Airport</button>
+      <button type="button" data-to="Den Haag Centraal">Den Haag Centraal</button>
+      <button type="button" data-to="Scheveningen">Scheveningen</button>
+    </div>
+    <div class="row">
+      <label class="field"><span>Datum</span><input id="date" name="date" type="date" required></label>
+      <label class="field"><span>Tijd</span><input id="time" name="time" type="time" required></label>
+      <label class="field"><span>Personen</span>
+        <select id="people" name="people"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+      </label>
+    </div>
+    <label class="field"><span>Opmerking (niet verplicht)</span><input id="note" name="note" placeholder="Bijv. 2 koffers, vluchtnummer of kinderzitje"></label>
+    <p class="form-error" id="formError" role="alert"></p>
+    <button class="btn btn-blue btn-wide" type="submit">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>Verstuur via WhatsApp
+    </button>
+    <p class="small">Liever bellen? <a class="js-tel" href="tel:+31600000000"><span class="js-tel-text">06 00 00 00 00</span></a></p>
+  </form>
+</section>
+
+<section id="diensten" class="section">
+  <div class="wrap">
+    <h2 class="h2">Waar wil je heen?</h2>
+    <p class="section-lead">Van een vroege vlucht tot een late avond in de stad. Twan rijdt je overal in de regio Den Haag naartoe, en verder als het moet.</p>
+    <div class="services">
+      <article class="service">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 19h19M3.5 14.5l7-1.8L14 4.8a1.6 1.6 0 0 1 2.9.8l-1.4 6.1 4.2-1.1a1.5 1.5 0 0 1 .8 2.9L5 18z"/></svg>
+        <h3>Luchthavenvervoer</h3>
+        <p>Op tijd naar Schiphol of Rotterdam The Hague Airport. Hulp met je koffers en ophalen bij aankomst.</p>
+      </article>
+      <article class="service">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 17l-2 4M15 17l2 4"/><circle cx="9" cy="14" r=".6"/><circle cx="15" cy="14" r=".6"/></svg>
+        <h3>Station en stad</h3>
+        <p>Naar Den Haag Centraal, Hollands Spoor, het ziekenhuis of een afspraak. Snel en zonder parkeergedoe.</p>
+      </article>
+      <article class="service">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+        <h3>Zakelijk vervoer</h3>
+        <p>Netjes en stil vervoer naar een meeting of evenement. Rustig werken of bellen onderweg.</p>
+      </article>
+      <article class="service">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg>
+        <h3>Avond en uitgaan</h3>
+        <p>Veilig naar huis na een feest, etentje of concert. Boek vooraf, dan sta je niet te wachten.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap why">
+    <div class="why-text">
+      <h2 class="h2">Waarom Datlexx?</h2>
+      <ul class="why-list">
+        <li><b>Elektrisch en stil.</b> Je rijdt in een Tesla: comfortabel, schoon en zonder lawaai.</li>
+        <li><b>Persoonlijk.</b> Je boekt bij Twan en je rijdt met Twan. Je weet wie er voor de deur staat.</li>
+        <li><b>Prijs vooraf.</b> Je vraagt je prijs via WhatsApp voordat je instapt. Geen verrassingen.</li>
+        <li><b>Op tijd.</b> Voor een vlucht of afspraak plant Twan ruim vooraf, zodat je rustig aankomt.</li>
+      </ul>
+    </div>
+    <div class="plate-card" aria-hidden="true">
+      <span class="plate-label">Officiële taxi</span>
+      <span class="plate">TAXI</span>
+      <span class="plate-sub">Blauw taxikenteken, ingeschreven bij de KVK</span>
+    </div>
+  </div>
+</section>
+
+<section id="over" class="section">
+  <div class="wrap about">
+    <img class="about-img" src="img/twan.jpg" alt="Foto van Twan, de chauffeur van Datlexx Taxi" width="600" height="600">
+    <div>
+      <h2 class="h2">Hoi, ik ben Twan</h2>
+      <p>Ik ben de chauffeur en eigenaar van Datlexx. Ik woon in Den Haag en ken de stad goed: ik heb als pakketbezorger bij DHL door de hele regio gereden en werk in de beveiliging, dus op tijd zijn en zorgen dat mensen veilig zijn, zit in mijn werk.</p>
+      <p>Ik help graag mensen. Of je nu vroeg naar Schiphol moet of laat naar huis wilt, ik breng je rustig en veilig waar je moet zijn. Ik spreek Nederlands en Engels.</p>
+      <a class="btn btn-dark js-wa" href="https://wa.me/31600000000" target="_blank" rel="noopener">Stuur Twan een bericht</a>
+    </div>
+  </div>
+</section>
+
+<section class="section soft">
+  <div class="wrap faq">
+    <h2 class="h2">Veelgestelde vragen</h2>
+    <details><summary>Hoe boek ik een taxi?</summary><p>Vul het formulier bovenaan in en druk op "Verstuur via WhatsApp". Je bericht staat dan klaar in WhatsApp. Twan stuurt je zo snel mogelijk een bevestiging en de prijs. Bellen kan ook.</p></details>
+    <details><summary>Wat kost een rit?</summary><p>Dat hangt af van de afstand en de tijd. Je krijgt altijd vooraf een prijs via WhatsApp, zodat je weet waar je aan toe bent.</p></details>
+    <details><summary>Kan ik ook vooruit boeken?</summary><p>Ja, juist voor vluchten en afspraken is dat slim. Boek een paar dagen of zelfs weken vooruit, dan is je rit zeker.</p></details>
+    <details><summary>Hoeveel personen passen er in de taxi?</summary><p>Maximaal 4 personen met normale bagage. Heb je veel koffers? Zet het bij de opmerking, dan denkt Twan mee.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <div>
+    <h2 class="h2" style="color:#fff">Klaar om te rijden?</h2>
+    <p>Stuur een WhatsApp of bel direct. Den Haag, Rijswijk, Delft, Voorburg, Zoetermeer, Wassenaar en verder.</p>
+  </div>
+  <div class="contact-actions">
+    <a class="btn btn-blue js-wa" href="https://wa.me/31600000000" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn-ghost js-tel" href="tel:+31600000000">Bel <span class="js-tel-text">06 00 00 00 00</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span><b>Datlexx Taxi</b>, Den Haag</span>
+    <span>KVK 88473619</span>
+    <a href="mailto:twandarbendy1@gmail.com">twandarbendy1@gmail.com</a>
+    <span>Website door <a href="https://klikklaar.github.io/">Klikklaar</a></span>
+  </div>
+</footer>
+
+<a class="float-wa js-wa" href="https://wa.me/31600000000" target="_blank" rel="noopener" aria-label="Stuur een WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+</a>
+
+<script>
+(() => {
+  // Twan's number in one place. Format: 31 + number without the 0.
+  const PHONE = "31600000000";
+  const PHONE_TEXT = "06 00 00 00 00";
+  const hello = "Hoi Twan, ik wil graag een taxi boeken.";
+  document.querySelectorAll(".js-wa").forEach((a) => a.href = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(hello));
+  document.querySelectorAll("a.js-tel").forEach((a) => a.href = "tel:+" + PHONE);
+  document.querySelectorAll(".js-tel-text").forEach((s) => s.textContent = PHONE_TEXT);
+
+  const date = document.getElementById("date");
+  const today = new Date(); const iso = (d) => d.toISOString().slice(0, 10);
+  date.min = iso(today); date.value = iso(today);
+
+  document.querySelectorAll(".quick button").forEach((b) => b.addEventListener("click", () => {
+    document.getElementById("to").value = b.dataset.to;
+    document.querySelectorAll(".quick button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  }));
+
+  document.getElementById("booking").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const v = (id) => document.getElementById(id).value.trim();
+    const err = document.getElementById("formError");
+    if (!v("from") || !v("to") || !v("date") || !v("time")) { err.textContent = "Vul ophalen, bestemming, datum en tijd in."; return; }
+    err.textContent = "";
+    const d = new Date(v("date") + "T00:00").toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long" });
+    let msg = "Hoi Twan, ik wil graag een taxi boeken.\n\n" +
+      "Ophalen: " + v("from") + "\n" +
+      "Bestemming: " + v("to") + "\n" +
+      "Wanneer: " + d + " om " + v("time") + "\n" +
+      "Personen: " + v("people");
+    if (v("note")) msg += "\nOpmerking: " + v("note");
+    msg += "\n\nWat kost deze rit?";
+    window.open("https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>
